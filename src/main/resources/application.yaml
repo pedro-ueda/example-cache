@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: example-cache-b
+
+  jpa:
+    defer-datasource-initialization: true
+
+  cache:
+    type: redis
